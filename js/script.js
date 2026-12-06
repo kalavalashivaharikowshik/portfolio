@@ -50,12 +50,11 @@ document.addEventListener('DOMContentLoaded', () => {
 
     const typingElement = document.getElementById('typingText');
     const roles = [
-        "AI/ML Engineer",
+        "Machine Learning Engineer",
+        "Computer Vision Engineer",
+        "GenAI Developer",
         "Deep Learning Developer",
-        "FastAPI Backend Developer",
-        "Explainable AI Enthusiast",
-        "Python Developer",
-        "Machine Learning Engineer"
+        "Explainable AI Enthusiast"
     ];
 
     let roleIndex = 0;
