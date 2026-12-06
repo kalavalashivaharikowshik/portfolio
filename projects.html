@@ -164,16 +164,16 @@
                     <div class="project-carousel" data-carousel>
                         <div class="carousel-track">
                             <div class="carousel-slide active">
-                                <img loading="lazy" decoding="async" src="assets/images/projects/dr-1.webp" alt="DR System - Dashboard">
+                                <img loading="lazy" decoding="async" src="assets/images/projects/dr-1.webp?v=2" alt="DR System - analysis summary with severity probabilities and Grad-CAM">
                             </div>
                             <div class="carousel-slide">
-                                <img loading="lazy" decoding="async" src="assets/images/projects/dr-2.webp" alt="DR System - Grad-CAM heatmap">
+                                <img loading="lazy" decoding="async" src="assets/images/projects/dr-2.webp?v=2" alt="DR System - gallery of visual explanations">
                             </div>
                             <div class="carousel-slide">
-                                <img loading="lazy" decoding="async" src="assets/images/projects/dr-3.webp" alt="DR System - Evidence map">
+                                <img loading="lazy" decoding="async" src="assets/images/projects/dr-3.webp?v=2" alt="DR System - test-set results and confusion matrix">
                             </div>
                             <div class="carousel-slide">
-                                <img loading="lazy" decoding="async" src="assets/images/projects/dr-4.webp" alt="DR System - Clinical report">
+                                <img loading="lazy" decoding="async" src="assets/images/projects/dr-4.webp?v=2" alt="DR System - encrypted clinical PDF report">
                             </div>
                         </div>
 
@@ -197,16 +197,23 @@
                     </div>
                     <div class="project-info">
                         <h3>DR Explainable AI System</h3>
-                        <p>An end-to-end AI platform that detects diabetic retinopathy from retinal fundus images using EfficientNet-B3, with 7 layers of visual explanation including Grad-CAM, lesion overlays, and saliency maps to make AI decisions interpretable for clinicians. Generates secure password-protected PDF reports with automated email delivery.</p>
+                        <p>An end-to-end AI platform that grades diabetic retinopathy from retinal fundus images with EfficientNet-B3 (86.5% accuracy and 0.78 quadratic weighted kappa on 9,260 held-out test images) and explains every decision with 8 visual explanations, including Grad-CAM, lesion-candidate evidence maps, focus consistency and image-quality checks. Served with ONNX Runtime on a free 512 MB Render instance, with AES-256 encrypted PDF reports, email delivery, a tested FastAPI backend and CI/CD through GitHub Actions.</p>
                         <div class="tech-stack">
                             <span>Python</span>
+                            <span>PyTorch</span>
                             <span>EfficientNet-B3</span>
                             <span>Grad-CAM</span>
+                            <span>ONNX Runtime</span>
                             <span>FastAPI</span>
-                            <span>PyTorch</span>
-                            <span>Computer Vision</span>
+                            <span>Docker</span>
+                            <span>GitHub Actions</span>
+                            <span>Render</span>
                         </div>
                         <div class="project-links">
+                            <a href="https://dr-explainable-ai-ab6k.onrender.com" target="_blank" rel="noopener">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+                                Live Demo
+                            </a>
                             <a href="https://github.com/kalavalashivaharikowshik/DR-Explainable-AI-System" target="_blank" rel="noopener">
                                 <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
                                 Code
