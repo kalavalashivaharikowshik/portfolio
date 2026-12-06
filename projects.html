@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Projects by Kalavala Shiva Hari Kowshik: full-stack AI platforms in agriculture, healthcare and pharmaceutical safety.">
+    <meta name="description" content="Projects by Kalavala Shiva Hari Kowshik: computer vision, NLP and GenAI systems taken to production in agriculture and healthcare.">
     <title>Projects | Kalavala Shiva Hari Kowshik</title>
     <meta name="theme-color" content="#0a0a14">
     <link rel="canonical" href="https://kalavalashivaharikowshik.github.io/portfolio/projects.html">
@@ -14,7 +14,7 @@
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="Kalavala Shiva Hari Kowshik">
     <meta property="og:title" content="Projects | Kalavala Shiva Hari Kowshik">
-    <meta property="og:description" content="Projects by Kalavala Shiva Hari Kowshik: full-stack AI platforms in agriculture, healthcare and pharmaceutical safety.">
+    <meta property="og:description" content="Projects by Kalavala Shiva Hari Kowshik: computer vision, NLP and GenAI systems taken to production in agriculture and healthcare.">
     <meta property="og:url" content="https://kalavalashivaharikowshik.github.io/portfolio/projects.html">
     <meta property="og:image" content="https://kalavalashivaharikowshik.github.io/portfolio/assets/images/og-image.png">
     <meta property="og:image:width" content="1200">
@@ -86,73 +86,59 @@
 
         <section class="projects">
             <div class="projects-grid">
-
-                <!-- YieldSense AI (newest, placed first) -->
-                <article class="project-card" data-tags="fullstack agritech ml">
+                <article class="project-card" data-tags="agritech cv mlops xai">
                     <div class="project-carousel" data-carousel>
                         <div class="carousel-track">
                             <div class="carousel-slide active">
-                                <img loading="lazy" decoding="async" src="assets/images/projects/yieldsense-1.webp" alt="YieldSense AI - Landing page">
+                                <img loading="lazy" decoding="async" src="assets/images/projects/plant-1.webp?v=2" alt="LeafScan - diagnosis with heatmap slider, outlined suspicious area and reliability checks">
                             </div>
+                            <div class="carousel-slide">
+                                <img loading="lazy" decoding="async" src="assets/images/projects/plant-2.webp?v=2" alt="LeafScan - side-by-side comparison of two likely diseases with a follow-up question">
+                            </div>
+                            <div class="carousel-slide">
+                                <img loading="lazy" decoding="async" src="assets/images/projects/plant-3.webp?v=2" alt="LeafScan - Tech mode with all class scores, stability variants, occlusion test and patch grid">
+                            </div>
+                            <div class="carousel-slide">
+                                <img loading="lazy" decoding="async" src="assets/images/projects/plant-4.webp?v=2" alt="LeafScan - mobile scan, result and action plan screens">
+                            </div>
+                        </div>
+
+                        <button class="carousel-btn carousel-prev" aria-label="Previous image">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"></polyline></svg>
+                        </button>
+                        <button class="carousel-btn carousel-next" aria-label="Next image">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"></polyline></svg>
+                        </button>
+
+                        <div class="carousel-dots">
+                            <button class="carousel-dot active" data-slide="0" aria-label="Go to image 1"></button>
+                            <button class="carousel-dot" data-slide="1" aria-label="Go to image 2"></button>
+                            <button class="carousel-dot" data-slide="2" aria-label="Go to image 3"></button>
+                            <button class="carousel-dot" data-slide="3" aria-label="Go to image 4"></button>
                         </div>
                     </div>
                     <div class="project-info">
-                        <h3>YieldSense AI: Crop Yield Prediction Platform</h3>
-                        <p>A full-stack agricultural web app, built as team lead, that predicts crop yield from historical crop data, weather and soil information. An end-to-end ML pipeline (cleaning, feature engineering, training, evaluation) selected Random Forest with about 0.99 R² on the test set. FastAPI + PostgreSQL power JWT auth, farm management, datasets and prediction history, while the React.js interface offers crop recommendations, weather and soil analysis, analytics, and PDF/CSV reports. Deployed on Microsoft Azure with Blob Storage for model management and GitHub Actions CI/CD.</p>
+                        <h3>LeafScan: Plant Disease Detection (Triton + ONNX)</h3>
+                        <p>Detects 38 diseases and healthy leaves across 14 crops with EfficientNet-B0 (94.2% accuracy on 380 PlantVillage images, and 99.4% when the app marks a result reliable) and tells farmers how far to trust each answer. Every result comes with a heatmap of where the model looked, a stability test, photo-quality checks, a follow-up question for look-alike diseases, and sourced treatment steps. Hybrid inference uses NVIDIA Triton when a GPU is available and falls back to ONNX Runtime on CPU; the same model runs in the browser for offline use and live camera scanning. Gemini explains results in six Indian languages. Deployed on a free 512 MB Render instance, with 50 automated tests and CI/CD through GitHub Actions.</p>
                         <div class="tech-stack">
                             <span>Python</span>
+                            <span>EfficientNet-B0</span>
+                            <span>NVIDIA Triton</span>
+                            <span>ONNX Runtime</span>
                             <span>FastAPI</span>
-                            <span>React.js</span>
-                            <span>PostgreSQL</span>
-                            <span>Scikit-learn</span>
-                            <span>Random Forest</span>
-                            <span>SQLAlchemy</span>
-                            <span>Azure</span>
-                            <span>GitHub Actions</span>
-                        </div>
-                        <div class="project-links">
-                            <a href="https://jolly-cliff-0c65da800.7.azurestaticapps.net/" target="_blank" rel="noopener">
-                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
-                                Live Demo
-                            </a>
-                            <a href="https://github.com/kalavalashivaharikowshik/YieldSense-AI" target="_blank" rel="noopener">
-                                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
-                                Code
-                            </a>
-                        </div>
-                    </div>
-                </article>
-
-                <!-- PharmaGuard AI -->
-                <article class="project-card" data-tags="fullstack healthcare agentic">
-                    <div class="project-carousel" data-carousel>
-                        <div class="carousel-track">
-                            <div class="carousel-slide active">
-                                <img loading="lazy" decoding="async" src="assets/images/projects/pharmaguard-1.webp" alt="PharmaGuard AI - Sign-in page">
-                            </div>
-                        </div>
-                    </div>
-                    <div class="project-info">
-                        <h3>PharmaGuard AI: Pharmaceutical Safety &amp; Recall Platform</h3>
-                        <p>An autonomous drug-safety platform that tracks every medicine batch from manufacturer to patient. Each batch gets a keccak256 fingerprint stored in a Solidity smart contract, so any database tampering is detected, and expired, recalled or tampered batches are revoked on-chain and blocked at the pharmacy counter via QR scan. A LangGraph workflow of five AI agents (Recall, Inventory, Compliance, Notification, Summary) runs recalls end to end with deadlines, escalation and Gemini summaries. Includes a NestJS API with role-based access for 6 roles, a React web dashboard, a React Native mobile app with one-tap scan verdicts, real-time and push/SMS notifications, and compliance reports.</p>
-                        <div class="tech-stack">
-                            <span>NestJS</span>
-                            <span>TypeScript</span>
                             <span>React</span>
-                            <span>React Native</span>
-                            <span>PostgreSQL</span>
-                            <span>Prisma</span>
-                            <span>Solidity</span>
-                            <span>LangGraph</span>
+                            <span>TypeScript</span>
                             <span>Gemini</span>
-                            <span>Redis</span>
+                            <span>Docker</span>
+                            <span>GitHub Actions</span>
+                            <span>Render</span>
                         </div>
                         <div class="project-links">
-                            <a href="https://pharmaguard-ai-tawny.vercel.app" target="_blank" rel="noopener">
+                            <a href="https://leafscan-jpfc.onrender.com" target="_blank" rel="noopener">
                                 <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
                                 Live Demo
                             </a>
-                            <a href="https://github.com/kalavalashivaharikowshik/pharmaguard-ai" target="_blank" rel="noopener">
+                            <a href="https://github.com/kalavalashivaharikowshik/plant-disease-detection-triton" target="_blank" rel="noopener">
                                 <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
                                 Code
                             </a>
@@ -250,8 +236,8 @@
                         </div>
                     </div>
                     <div class="project-info">
-                        <h3>MIMIC NLP Explainable AI</h3>
-                        <p>A multimodal deep learning system that predicts ICU patient mortality risk by fusing clinical text (BioBERT embeddings) with structured vitals/lab data. Features a novel multi-level explainability framework combining attention weights, SHAP global importance, and LIME local explanations to support clinical decision-making. Achieved 0.87 AUC on MIMIC dataset.</p>
+                        <h3>Explainable ICU Mortality Prediction (MIMIC, BioBERT)</h3>
+                        <p>A multimodal deep learning system that predicts ICU patient mortality risk by fusing clinical text (BioBERT embeddings) with structured vitals/lab data. Features a novel multi-level explainability framework combining attention weights, SHAP global importance, and LIME local explanations to support clinical decision-making. Achieved 0.87 AUROC. Served as a mixed-precision int8 ONNX model (2.2× smaller) in 342 MB of RAM at about 0.3 s per request.</p>
                         <div class="tech-stack">
                             <span>PyTorch</span>
                             <span>BioBERT</span>
@@ -261,6 +247,10 @@
                             <span>Transformers</span>
                         </div>
                         <div class="project-links">
+                            <a href="https://icu-mortality-xai.onrender.com" target="_blank" rel="noopener">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+                                Live Demo
+                            </a>
                             <a href="https://github.com/kalavalashivaharikowshik/mimic-nlp-explainable-ai" target="_blank" rel="noopener">
                                 <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
                                 Code
@@ -269,59 +259,34 @@
                     </div>
                 </article>
 
-                <article class="project-card" data-tags="agritech cv mlops xai">
+                <article class="project-card" data-tags="fullstack agritech ml">
                     <div class="project-carousel" data-carousel>
                         <div class="carousel-track">
                             <div class="carousel-slide active">
-                                <img loading="lazy" decoding="async" src="assets/images/projects/plant-1.webp?v=2" alt="LeafScan - diagnosis with heatmap slider, outlined suspicious area and reliability checks">
+                                <img loading="lazy" decoding="async" src="assets/images/projects/yieldsense-1.webp" alt="YieldSense AI - Landing page">
                             </div>
-                            <div class="carousel-slide">
-                                <img loading="lazy" decoding="async" src="assets/images/projects/plant-2.webp?v=2" alt="LeafScan - side-by-side comparison of two likely diseases with a follow-up question">
-                            </div>
-                            <div class="carousel-slide">
-                                <img loading="lazy" decoding="async" src="assets/images/projects/plant-3.webp?v=2" alt="LeafScan - Tech mode with all class scores, stability variants, occlusion test and patch grid">
-                            </div>
-                            <div class="carousel-slide">
-                                <img loading="lazy" decoding="async" src="assets/images/projects/plant-4.webp?v=2" alt="LeafScan - mobile scan, result and action plan screens">
-                            </div>
-                        </div>
-
-                        <button class="carousel-btn carousel-prev" aria-label="Previous image">
-                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"></polyline></svg>
-                        </button>
-                        <button class="carousel-btn carousel-next" aria-label="Next image">
-                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"></polyline></svg>
-                        </button>
-
-                        <div class="carousel-dots">
-                            <button class="carousel-dot active" data-slide="0" aria-label="Go to image 1"></button>
-                            <button class="carousel-dot" data-slide="1" aria-label="Go to image 2"></button>
-                            <button class="carousel-dot" data-slide="2" aria-label="Go to image 3"></button>
-                            <button class="carousel-dot" data-slide="3" aria-label="Go to image 4"></button>
                         </div>
                     </div>
                     <div class="project-info">
-                        <h3>LeafScan: Plant Disease Detection (Triton + ONNX)</h3>
-                        <p>Detects 38 diseases and healthy leaves across 14 crops with EfficientNet-B0 (94.2% accuracy on 380 PlantVillage images, and 99.4% when the app marks a result reliable) and tells farmers how far to trust each answer. Every result comes with a heatmap of where the model looked, a stability test, photo-quality checks, a follow-up question for look-alike diseases, and sourced treatment steps. Hybrid inference uses NVIDIA Triton when a GPU is available and falls back to ONNX Runtime on CPU; the same model runs in the browser for offline use and live camera scanning. Gemini explains results in six Indian languages. Deployed on a free 512 MB Render instance, with 50 automated tests and CI/CD through GitHub Actions.</p>
+                        <h3>YieldSense AI: Crop Yield Prediction Platform</h3>
+                        <p>A full-stack agricultural web app, built as team lead, that predicts crop yield from historical crop data, weather and soil information. An end-to-end ML pipeline (cleaning, feature engineering, training, evaluation) selected Random Forest, which reached about 0.95 R² on a time-based test (train 1997–2018, test 2019–2020). FastAPI + PostgreSQL power JWT auth, farm management, datasets and prediction history, while the React.js interface offers crop recommendations, weather and soil analysis, analytics, and PDF/CSV reports. Deployed on Microsoft Azure with Blob Storage for model management and GitHub Actions CI/CD.</p>
                         <div class="tech-stack">
                             <span>Python</span>
-                            <span>EfficientNet-B0</span>
-                            <span>NVIDIA Triton</span>
-                            <span>ONNX Runtime</span>
                             <span>FastAPI</span>
-                            <span>React</span>
-                            <span>TypeScript</span>
-                            <span>Gemini</span>
-                            <span>Docker</span>
+                            <span>React.js</span>
+                            <span>PostgreSQL</span>
+                            <span>Scikit-learn</span>
+                            <span>Random Forest</span>
+                            <span>SQLAlchemy</span>
+                            <span>Azure</span>
                             <span>GitHub Actions</span>
-                            <span>Render</span>
                         </div>
                         <div class="project-links">
-                            <a href="https://leafscan-jpfc.onrender.com" target="_blank" rel="noopener">
+                            <a href="https://jolly-cliff-0c65da800.7.azurestaticapps.net/" target="_blank" rel="noopener">
                                 <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
                                 Live Demo
                             </a>
-                            <a href="https://github.com/kalavalashivaharikowshik/plant-disease-detection-triton" target="_blank" rel="noopener">
+                            <a href="https://github.com/kalavalashivaharikowshik/YieldSense-AI" target="_blank" rel="noopener">
                                 <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
                                 Code
                             </a>
@@ -329,6 +294,41 @@
                     </div>
                 </article>
 
+                <article class="project-card" data-tags="fullstack healthcare agentic">
+                    <div class="project-carousel" data-carousel>
+                        <div class="carousel-track">
+                            <div class="carousel-slide active">
+                                <img loading="lazy" decoding="async" src="assets/images/projects/pharmaguard-1.webp" alt="PharmaGuard AI - Sign-in page">
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3>PharmaGuard AI: Pharmaceutical Safety &amp; Recall Platform</h3>
+                        <p>An autonomous drug-safety platform that tracks every medicine batch from manufacturer to patient. Each batch gets a keccak256 fingerprint stored in a Solidity smart contract, so any database tampering is detected, and expired, recalled or tampered batches are revoked on-chain and blocked at the pharmacy counter via QR scan. A LangGraph workflow of five AI agents (Recall, Inventory, Compliance, Notification, Summary) runs recalls end to end with deadlines, escalation and Gemini summaries. Includes a NestJS API with role-based access for 6 roles, a React web dashboard, a React Native mobile app with one-tap scan verdicts, real-time and push/SMS notifications, and compliance reports.</p>
+                        <div class="tech-stack">
+                            <span>NestJS</span>
+                            <span>TypeScript</span>
+                            <span>React</span>
+                            <span>React Native</span>
+                            <span>PostgreSQL</span>
+                            <span>Prisma</span>
+                            <span>Solidity</span>
+                            <span>LangGraph</span>
+                            <span>Gemini</span>
+                            <span>Redis</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://pharmaguard-ai-tawny.vercel.app" target="_blank" rel="noopener">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+                                Live Demo
+                            </a>
+                            <a href="https://github.com/kalavalashivaharikowshik/pharmaguard-ai" target="_blank" rel="noopener">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
+                                Code
+                            </a>
+                        </div>
+                    </div>
+                </article>
             </div>
         </section>
     </main>
