@@ -421,7 +421,7 @@ body.light-mode .metric-badge {
 }
 
 .filter-count {
-    opacity: 0.6;
+    opacity: 0.9;
     font-size: 0.8em;
     margin-left: 4px;
 }
