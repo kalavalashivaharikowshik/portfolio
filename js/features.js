@@ -240,6 +240,7 @@
             { g: 'Pages', t: 'Home', run: go('index.html') },
             { g: 'Pages', t: 'About', run: go('about.html') },
             { g: 'Pages', t: 'Projects', run: go('projects.html') },
+            { g: 'Pages', t: 'Internships', run: go('internships.html') },
             { g: 'Pages', t: 'Publications', run: go('publications.html') },
             { g: 'Pages', t: 'Skills', run: go('skills.html') },
             { g: 'Pages', t: 'Certificates', run: go('certificates.html') },
