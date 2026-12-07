@@ -752,3 +752,22 @@ body.light-mode .metric-badge {
         left: 0;
     }
 }
+
+/* ===== Certificates page: Internships section ===== */
+.internships {
+    position: relative;
+    z-index: 1;
+    padding-top: 0;
+    padding-bottom: var(--space-lg);
+}
+.internships .pub-title {
+    font-size: clamp(1.25rem, 2.5vw, 1.6rem);
+}
+.cert-heading {
+    position: relative;
+    z-index: 1;
+    padding-bottom: 0;
+}
+.cert-heading .section-title {
+    margin-bottom: var(--space-md);
+}
